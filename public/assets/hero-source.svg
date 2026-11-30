@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00463c"/><stop offset="1" stop-color="#0a5c4f"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d6b5d"/><stop offset="1" stop-color="#00463c"/></linearGradient>
+<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a2a"/><stop offset="1" stop-color="#0d1616"/></linearGradient>
+<g id="c20"><rect width="58" height="30" rx="2"/><path d="M6 4v22M14 4v22M22 4v22M30 4v22M38 4v22M46 4v22M54 4v22" stroke="#000" stroke-opacity=".18" stroke-width="2"/></g>
+<g id="c40"><rect width="116" height="30" rx="2"/><path d="M8 4v22M18 4v22M28 4v22M38 4v22M48 4v22M58 4v22M68 4v22M78 4v22M88 4v22M98 4v22M108 4v22" stroke="#000" stroke-opacity=".18" stroke-width="2"/></g>
+<g id="wag"><rect x="0" y="0" width="132" height="10" fill="#1b2a2a"/><circle cx="20" cy="16" r="8" fill="#0d1616"/><circle cx="40" cy="16" r="8" fill="#0d1616"/><circle cx="92" cy="16" r="8" fill="#0d1616"/><circle cx="112" cy="16" r="8" fill="#0d1616"/></g>
+</defs>
+<rect width="1600" height="700" fill="url(#sky)"/>
+<!-- distant hills -->
+<path d="M0 360 C200 310 380 340 560 320 C760 298 940 340 1120 318 C1300 296 1460 330 1600 312 V700 H0Z" fill="#0b5a4d"/>
+<!-- route network -->
+<g fill="none" stroke="#e6f5c8" stroke-opacity=".55" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round">
+<path d="M140 210 C360 120 560 260 780 170 S1180 120 1460 220"/>
+<path d="M300 280 C520 200 820 300 1060 230"/>
+</g>
+<g fill="#e6f5c8"><circle cx="140" cy="210" r="9"/><circle cx="780" cy="170" r="9"/><circle cx="1460" cy="220" r="9"/><circle cx="1060" cy="230" r="7"/><circle cx="300" cy="280" r="7"/></g>
+<g fill="#ff6f59"><circle cx="780" cy="170" r="22" fill-opacity=".25"/><circle cx="780" cy="170" r="5"/></g>
+<!-- control tower -->
+<g transform="translate(1250 120)">
+<rect x="34" y="70" width="32" height="250" fill="#0d1616"/>
+<rect x="40" y="70" width="8" height="250" fill="#2a3b3b"/>
+<path d="M0 70 L100 70 L88 20 L12 20Z" fill="#1b2a2a"/>
+<rect x="18" y="30" width="64" height="26" fill="#e6f5c8" fill-opacity=".9"/>
+<rect x="45" y="0" width="10" height="22" fill="#1b2a2a"/><circle cx="50" cy="-4" r="6" fill="#ff6f59"/>
+</g>
+<!-- sea -->
+<rect x="0" y="430" width="760" height="270" fill="url(#sea)"/>
+<g stroke="#e6f5c8" stroke-opacity=".25" stroke-width="3"><path d="M40 600h120M260 640h160M520 590h140M120 670h90"/></g>
+<!-- ship -->
+<g transform="translate(80 330)">
+<path d="M0 100 H600 L560 160 H40Z" fill="url(#hull)"/>
+<rect x="0" y="100" width="600" height="8" fill="#ff6f59"/>
+<rect x="470" y="20" width="70" height="80" fill="#e8efe9"/><rect x="480" y="30" width="50" height="12" fill="#1b2a2a"/><rect x="495" y="0" width="16" height="22" fill="#1b2a2a"/>
+<use href="#c40" x="30" y="70" fill="#ff6f59"/><use href="#c40" x="150" y="70" fill="#e6f5c8"/><use href="#c40" x="270" y="70" fill="#5fb8a5"/><use href="#c20" x="390" y="70" fill="#f4f1e8"/>
+<use href="#c40" x="30" y="40" fill="#5fb8a5"/><use href="#c20" x="150" y="40" fill="#ff6f59"/><use href="#c20" x="212" y="40" fill="#f4f1e8"/><use href="#c40" x="274" y="40" fill="#ffb4a6"/><use href="#c20" x="394" y="40" fill="#e6f5c8"/>
+<use href="#c20" x="60" y="10" fill="#f4f1e8"/><use href="#c40" x="122" y="10" fill="#e6f5c8"/><use href="#c40" x="242" y="10" fill="#ff6f59"/>
+</g>
+<!-- quay and crane -->
+<rect x="700" y="440" width="900" height="260" fill="#123c35"/>
+<rect x="700" y="440" width="900" height="10" fill="#1f5a50"/>
+<g transform="translate(640 150)" fill="#e6f5c8">
+<rect x="120" y="60" width="16" height="240"/><rect x="200" y="60" width="16" height="240"/>
+<rect x="-40" y="50" width="300" height="18"/><rect x="230" y="20" width="16" height="40"/>
+<rect x="30" y="68" width="4" height="120" fill="#e6f5c8" fill-opacity=".8"/>
+<use href="#c20" x="3" y="188" fill="#ff6f59"/>
+</g>
+<!-- container stacks on quay -->
+<g transform="translate(920 360)">
+<use href="#c40" x="0" y="50" fill="#5fb8a5"/><use href="#c40" x="0" y="20" fill="#f4f1e8"/><use href="#c20" x="0" y="-10" fill="#ff6f59"/>
+<use href="#c40" x="126" y="50" fill="#ff6f59"/><use href="#c20" x="126" y="20" fill="#e6f5c8"/><use href="#c20" x="188" y="20" fill="#5fb8a5"/>
+</g>
+<!-- rail line -->
+<rect x="700" y="545" width="900" height="6" fill="#0d1616"/>
+<g stroke="#0d1616" stroke-width="4"><path d="M720 551v10M760 551v10M800 551v10M840 551v10M880 551v10M920 551v10M960 551v10M1000 551v10M1040 551v10M1080 551v10M1120 551v10M1160 551v10M1200 551v10M1240 551v10M1280 551v10M1320 551v10M1360 551v10M1400 551v10M1440 551v10M1480 551v10M1520 551v10M1560 551v10"/></g>
+<g transform="translate(760 503)">
+<use href="#wag" x="0" y="26"/><use href="#c40" x="8" y="-4" fill="#ff6f59"/>
+<use href="#wag" x="140" y="26"/><use href="#c20" x="148" y="-4" fill="#e6f5c8"/><use href="#c20" x="208" y="-4" fill="#5fb8a5"/>
+<use href="#wag" x="280" y="26"/><use href="#c40" x="288" y="-4" fill="#f4f1e8"/>
+<use href="#wag" x="420" y="26"/><use href="#c40" x="428" y="-4" fill="#5fb8a5"/>
+<g transform="translate(560 0)"><rect x="0" y="-14" width="150" height="40" rx="6" fill="#ff6f59"/><rect x="100" y="-30" width="50" height="24" rx="3" fill="#e6f5c8"/><rect x="110" y="-24" width="30" height="12" fill="#1b2a2a"/><circle cx="25" cy="42" r="9" fill="#0d1616"/><circle cx="55" cy="42" r="9" fill="#0d1616"/><circle cx="100" cy="42" r="9" fill="#0d1616"/><circle cx="128" cy="42" r="9" fill="#0d1616"/></g>
+</g>
+<!-- road and truck -->
+<rect x="700" y="620" width="900" height="44" fill="#0d1616"/>
+<path d="M720 642h60M840 642h60M960 642h60M1080 642h60M1200 642h60M1320 642h60M1440 642h60" stroke="#e6f5c8" stroke-width="4" stroke-opacity=".6"/>
+<g transform="translate(1180 576)">
+<use href="#c40" x="0" y="0" fill="#e6f5c8"/><rect x="-4" y="30" width="150" height="8" fill="#1b2a2a"/>
+<path d="M122 4h34l16 18v16h-50z" fill="#ff6f59"/><rect x="132" y="9" width="18" height="11" fill="#1b2a2a"/>
+<circle cx="16" cy="42" r="9" fill="#2a3b3b"/><circle cx="40" cy="42" r="9" fill="#2a3b3b"/><circle cx="150" cy="42" r="9" fill="#2a3b3b"/>
+</g>
+</svg>

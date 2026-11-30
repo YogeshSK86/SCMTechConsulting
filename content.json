@@ -1,0 +1,732 @@
+{
+  "settings": {
+    "siteUrl": "https://scmtechconsulting.com",
+    "company": "SCM Tech Consulting LLP",
+    "shortName": "SCM Tech Consulting",
+    "tagline": "Logistics technology & data · Nashik",
+    "email": "info@scmtechconsulting.com",
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "country": "India",
+    "heroImage": "/assets/hero.jpg",
+    "heroImageAlt": "Illustration of a container ship, port cranes, container train and truck connected by tracking pins across a world map",
+    "footerAbout": "Transport management, export and EXIM control towers, multimodal logistics data and automotive analytics for Indian businesses.",
+    "seoDescription": "Transport management system, export and EXIM control towers, rail, ocean and road logistics data, automotive data and Power BI dashboards for Indian businesses.",
+    "keywords": [
+      "Transport Management System",
+      "Export control tower",
+      "EXIM control tower",
+      "Container tracking",
+      "Rail freight tracking",
+      "Logistics visibility",
+      "Vehicle registration data",
+      "Power BI dashboards",
+      "Supply chain analytics"
+    ],
+    "nav": [
+      {
+        "href": "/",
+        "label": "Home"
+      },
+      {
+        "href": "/solutions",
+        "label": "Solutions"
+      },
+      {
+        "href": "/logistics-data",
+        "label": "Logistics Data"
+      },
+      {
+        "href": "/auto-data-analytics",
+        "label": "Auto Data & Analytics"
+      },
+      {
+        "href": "/industries",
+        "label": "Industries"
+      },
+      {
+        "href": "/about",
+        "label": "About"
+      }
+    ],
+    "footerSolutions": [
+      {
+        "href": "/solutions#tms",
+        "label": "Transport Management (TMS)"
+      },
+      {
+        "href": "/solutions#export-control-tower",
+        "label": "Export Control Tower"
+      },
+      {
+        "href": "/solutions#exim-control-tower",
+        "label": "EXIM Control Tower"
+      },
+      {
+        "href": "/logistics-data",
+        "label": "Rail, ocean & road data"
+      },
+      {
+        "href": "/auto-data-analytics",
+        "label": "Auto data & Power BI"
+      }
+    ],
+    "cta": {
+      "heading": "Want to see it on your own shipments?",
+      "text": "Share a few lanes or shipments and we will show you a working demo on your data.",
+      "button": "Request a demo"
+    }
+  },
+  "founders": [
+    {
+      "name": "Mr. Abhishek",
+      "initials": "A",
+      "role": "Co-founder",
+      "bio": "Brings experience in export–import operations, freight forwarding and transport coordination, together with logistics analytics in Power BI and SQL."
+    },
+    {
+      "name": "Mr. Praveen",
+      "initials": "P",
+      "role": "Co-founder",
+      "bio": "Co-founder of SCM Tech Consulting LLP, working with clients on solution delivery and partnerships."
+    }
+  ],
+  "datasets": [
+    {
+      "title": "Rail freight movement",
+      "text": "Container and wagon movements between ports, ICDs and terminals, with train and station events."
+    },
+    {
+      "title": "Ocean vessel & port calls",
+      "text": "Vessel schedules, port arrivals and departures, berthing and transshipment events."
+    },
+    {
+      "title": "Container milestones",
+      "text": "Gate-in, loading, discharge, yard dwell and empty return events for each container."
+    },
+    {
+      "title": "Road vehicle & toll crossings",
+      "text": "Vehicle details, permits and highway toll-plaza crossings for live trip tracking."
+    },
+    {
+      "title": "Customs filing status",
+      "text": "Shipping bill, LEO, Bill of Entry and out-of-charge status for each shipment."
+    },
+    {
+      "title": "Vehicle registration data",
+      "text": "Monthly registrations by RTO, PIN code, brand, model, variant and fuel type."
+    }
+  ],
+  "industries": [
+    {
+      "title": "Automotive & auto components",
+      "text": "Inbound parts, CKD/SKD exports, dealer dispatch and registration-led demand planning."
+    },
+    {
+      "title": "Engineering & capital goods",
+      "text": "Project cargo, ODC moves, multi-vendor exports and plant-to-port planning."
+    },
+    {
+      "title": "Chemicals & pharmaceuticals",
+      "text": "DG and temperature-sensitive cargo, documentation accuracy and audit trails."
+    },
+    {
+      "title": "Textiles & apparel",
+      "text": "High-frequency LCL and FCL exports, buyer deadlines and LC compliance."
+    },
+    {
+      "title": "Agri, food & perishables",
+      "text": "Reefer containers, rail rakes, seasonal peaks and transit-time control."
+    },
+    {
+      "title": "FMCG & retail",
+      "text": "Primary and secondary freight, transporter performance and cost per case."
+    },
+    {
+      "title": "Steel, metals & mining",
+      "text": "Rail rake planning, heavy-haul trucking and port evacuation."
+    },
+    {
+      "title": "Electronics & electricals",
+      "text": "High-value imports, BIS-linked clearance and duty planning."
+    },
+    {
+      "title": "Freight forwarders & CHAs",
+      "text": "Multi-client visibility, customer DSRs and milestone alerts at scale."
+    },
+    {
+      "title": "E-commerce & 3PL",
+      "text": "Line-haul tracking, hub dwell time and SLA dashboards."
+    }
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "path": "/",
+      "title": "SCM Tech Consulting | TMS, Export & EXIM Control Tower, Logistics Data – Nashik",
+      "description": "Transport management system, export and EXIM control towers, rail, ocean and road logistics data, automotive data and Power BI dashboards for Indian shippers, exporters and forwarders. Based in Nashik, Maharashtra.",
+      "sections": [
+        {
+          "type": "hero",
+          "heading": "See every shipment – by rail, sea and road – from one control tower",
+          "text": "SCM Tech Consulting builds transport management systems, export and EXIM control towers and logistics data feeds for Indian manufacturers, exporters and forwarders – and turns that data into decisions with Power BI.",
+          "buttons": [
+            {
+              "text": "Request a demo",
+              "href": "/contact",
+              "style": "p"
+            },
+            {
+              "text": "Explore solutions",
+              "href": "/solutions",
+              "style": "s"
+            }
+          ],
+          "tracker": {
+            "title": "Export shipment · Pune → Hamburg",
+            "note": "Example view",
+            "steps": [
+              {
+                "title": "Factory stuffing done",
+                "text": "Container sealed · VGM filed",
+                "state": "done"
+              },
+              {
+                "title": "Shipping bill – LEO granted",
+                "text": "Customs cleared",
+                "state": "done"
+              },
+              {
+                "title": "Rail: ICD → Nhava Sheva",
+                "text": "Train arrived at port terminal",
+                "state": "done"
+              },
+              {
+                "title": "Vessel ETD moved +2 days",
+                "text": "Customer DSR updated automatically",
+                "state": "alert"
+              },
+              {
+                "title": "BL release",
+                "text": "Waiting for sailing",
+                "state": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cards",
+          "cols": 4,
+          "heading": "Four solutions, one view of your supply chain",
+          "intro": "Start with the module you need most. Each one runs on the same multimodal data layer, so adding the next is simple.",
+          "items": [
+            {
+              "icon": "truck",
+              "title": "Transport Management System",
+              "text": "Plan loads, assign transporters, track trips and audit freight bills in one place.",
+              "link": "/solutions#tms",
+              "linkText": "TMS details →"
+            },
+            {
+              "icon": "tower",
+              "title": "Export Control Tower",
+              "text": "Booking to BL release: every export milestone, document and cut-off, with alerts before deadlines slip.",
+              "link": "/solutions#export-control-tower",
+              "linkText": "Export tower →"
+            },
+            {
+              "icon": "globe",
+              "title": "EXIM Control Tower",
+              "text": "Imports and exports together: port, CFS, ICD and rail legs, customs status and detention exposure.",
+              "link": "/solutions#exim-control-tower",
+              "linkText": "EXIM tower →"
+            },
+            {
+              "icon": "chart",
+              "title": "Auto Data & Analytics",
+              "text": "Vehicle registration and trade data, market share and Power BI dashboards for sales and planning teams.",
+              "link": "/auto-data-analytics",
+              "linkText": "Analytics →"
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "style": "green",
+          "heading": "Built on multimodal logistics data",
+          "intro": "We connect to rail, ocean, road and customs data sources and combine them with your own orders and shipments – so status updates come from events, not phone calls.",
+          "button": {
+            "text": "See the data sets",
+            "href": "/logistics-data"
+          }
+        },
+        {
+          "type": "flow",
+          "heading": "How a control tower project runs",
+          "intro": "Most clients see their first live dashboard within weeks, not months – because we start from the data you already have.",
+          "steps": [
+            {
+              "title": "Discover",
+              "text": "Map lanes, partners and the decisions you want to speed up."
+            },
+            {
+              "title": "Connect",
+              "text": "Link orders, ERP extracts and rail, ocean, road and customs feeds."
+            },
+            {
+              "title": "Configure",
+              "text": "Milestones, cut-offs, alerts and user roles for each team."
+            },
+            {
+              "title": "Go live",
+              "text": "Control tower, TMS screens and Power BI dashboards for daily use."
+            },
+            {
+              "title": "Improve",
+              "text": "Monthly reviews on delays, costs and transporter performance."
+            }
+          ]
+        },
+        {
+          "type": "industries",
+          "style": "soft",
+          "limit": 6,
+          "heading": "Industries we serve",
+          "intro": "Logistics problems look different in every sector. Our solutions are configured for the cargo, documents and partners you work with.",
+          "link": {
+            "text": "All industries →",
+            "href": "/industries"
+          }
+        },
+        {
+          "type": "split",
+          "heading": "Founded in Nashik by logistics and data practitioners",
+          "intro": "SCM Tech Consulting LLP is led by **Mr. Abhishek** and **Mr. Praveen**. We work with shippers, exporters, forwarders and CHAs across India from our office in Nashik, Maharashtra.",
+          "button": {
+            "text": "About us",
+            "href": "/about"
+          },
+          "cardTitle": "Why clients choose us",
+          "ticks": [
+            "Shipment-level operations know-how: bookings, customs, rail and road legs",
+            "One data layer for TMS, control towers and analytics",
+            "Power BI dashboards your managers can actually use",
+            "Fast pilots on your own lanes before any long commitment"
+          ]
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "file": "solutions.html",
+      "path": "/solutions",
+      "crumb": "Solutions",
+      "title": "TMS, Export Control Tower & EXIM Control Tower Solutions | SCM Tech Consulting",
+      "description": "Transport management system (TMS), export control tower and EXIM control tower for Indian shippers and exporters: load planning, transporter management, shipment tracking, customs milestones, alerts and dashboards.",
+      "image": "/assets/port-connected.jpg",
+      "imageAlt": "Container ship, port cranes, container train and truck at sunset with tracking pins",
+      "pageHeading": "Solutions for transport, exports and imports",
+      "pageLead": "Three connected products – a transport management system, an export control tower and an EXIM control tower – running on one logistics data layer.",
+      "sections": [
+        {
+          "type": "split",
+          "id": "tms",
+          "icon": "truck",
+          "heading": "Transport Management System (TMS)",
+          "intro": "For shippers and manufacturers moving goods by road and rail every day. Replace phone calls and spreadsheets with one system for planning, placement, tracking and freight settlement.",
+          "button": {
+            "text": "Request a TMS demo",
+            "href": "/contact?interest=TMS"
+          },
+          "ticks": [
+            "**Order and load planning** – combine orders into loads by route, vehicle type and delivery date",
+            "**Transporter management** – indents, vehicle placement, contracted rates and auto-rating",
+            "**Trip tracking** – GPS, SIM and highway toll-crossing events with live ETA",
+            "**Container movements** – empty pickup, factory placement, port or ICD gate-in and empty return",
+            "**e-POD and delivery confirmation** with photo and timestamp",
+            "**Freight audit** – match bills with trips, rates, detention and waiting charges",
+            "**Performance** – on-time placement, transit time and cost per tonne-km by transporter"
+          ]
+        },
+        {
+          "type": "split",
+          "id": "export-control-tower",
+          "icon": "tower",
+          "style": "soft",
+          "heading": "Export Control Tower",
+          "intro": "For exporters, forwarders and CHAs who need to know – before the customer asks – where every export shipment stands and what is at risk.",
+          "button": {
+            "text": "Request an export tower demo",
+            "href": "/contact?interest=Export%20Control%20Tower"
+          },
+          "ticks": [
+            "**End-to-end milestones** – booking, empty release, stuffing, VGM, shipping bill, LEO, gate-in, loading, sailing, BL release",
+            "**Cut-off watch** – gate, VGM, SI and customs cut-offs with alerts before they are missed",
+            "**Ocean visibility** – vessel schedule changes, roll-overs, transshipment and ETA updates",
+            "**Document checklist** – invoice, packing list, certificate of origin and BL draft status per shipment",
+            "**Customer DSR** – automatic daily status reports to each buyer or customer",
+            "**Post-shipment** – export realisation and incentive claim tracking"
+          ]
+        },
+        {
+          "type": "split",
+          "id": "exim-control-tower",
+          "icon": "globe",
+          "heading": "EXIM Control Tower",
+          "intro": "For importers and exporters with both inbound and outbound flows – one tower across ocean, port, CFS, ICD, rail and road, with customs status at every step.",
+          "button": {
+            "text": "Request an EXIM tower demo",
+            "href": "/contact?interest=EXIM%20Control%20Tower"
+          },
+          "ticks": [
+            "**Inbound visibility** – pre-alert, vessel arrival, IGM, Bill of Entry, duty, examination and out-of-charge",
+            "**Port-to-ICD rail legs** – container train departure, arrival and dwell at each terminal",
+            "**Detention and demurrage** – free-day countdown and cost exposure for every container",
+            "**Partner scorecards** – CHAs, forwarders, transporters and shipping lines measured on real events",
+            "**Exceptions first** – one screen for delayed, held and at-risk shipments",
+            "**Management dashboards** – lead times, clearance times and landed cost trends in Power BI"
+          ]
+        },
+        {
+          "type": "data",
+          "style": "green",
+          "heading": "Everything shares one data layer",
+          "intro": "TMS trips, export and import milestones and analytics all read from the same events – rail, ocean, road and customs – so every team sees one version of the truth."
+        },
+        {
+          "type": "table",
+          "heading": "Which solution fits you?",
+          "head": [
+            "If you are…",
+            "Start with",
+            "Typical first result"
+          ],
+          "rows": [
+            [
+              "A manufacturer moving goods by road and rail",
+              "TMS",
+              "Live trip tracking and transporter on-time reports"
+            ],
+            [
+              "An exporter or forwarder handling many export files",
+              "Export Control Tower",
+              "Automatic DSRs and cut-off alerts"
+            ],
+            [
+              "A company with both imports and exports",
+              "EXIM Control Tower",
+              "Clearance-time and detention dashboards"
+            ],
+            [
+              "A sales, marketing or strategy team",
+              "Auto Data & Analytics",
+              "Market share and demand maps in Power BI"
+            ]
+          ]
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "file": "logistics-data.html",
+      "path": "/logistics-data",
+      "crumb": "Logistics Data",
+      "title": "Rail, Ocean & Road Logistics Data for India | Container & Shipment Tracking | SCM Tech Consulting",
+      "description": "Multimodal logistics data for India: rail freight and container movement, ocean vessel and port call events, road vehicle and toll-crossing data, customs filing status and vehicle registration data – via API, dashboards or scheduled files.",
+      "image": "/assets/port-aerial.jpg",
+      "imageAlt": "Aerial view of a container port with ship, rail and trucks linked by tracking lines",
+      "pageHeading": "Multimodal logistics data for India",
+      "pageLead": "Rail, ocean, road and customs events in one feed – ready for your TMS, ERP, control tower or analytics team.",
+      "sections": [
+        {
+          "type": "cards",
+          "cols": 3,
+          "heading": "Data sets we work with",
+          "intro": "Each data set is cleaned, matched to your containers, vehicles and shipments, and delivered in the format your team uses.",
+          "items": [
+            {
+              "icon": "rail",
+              "title": "Rail freight & container trains",
+              "text": "Container and wagon movement between ports, ICDs and private terminals: departure, arrival, station events and dwell time. Useful for port-to-hinterland visibility and rake planning."
+            },
+            {
+              "icon": "ship",
+              "title": "Ocean vessels & port calls",
+              "text": "Vessel schedules, port arrival and departure, berthing and transshipment events, linked to your bookings and bills of lading."
+            },
+            {
+              "icon": "map",
+              "title": "Container milestones",
+              "text": "Gate-in and gate-out at terminals and CFSs, load and discharge, yard dwell and empty return – the base for detention control."
+            },
+            {
+              "icon": "truck",
+              "title": "Road vehicles & toll crossings",
+              "text": "Vehicle and permit details and highway toll-plaza crossing events, giving trip tracking without installing devices on every truck."
+            },
+            {
+              "icon": "file",
+              "title": "Customs filing status",
+              "text": "Shipping bill, LEO, Bill of Entry, duty payment and out-of-charge status for each shipment, shown as milestones in your control tower."
+            },
+            {
+              "icon": "car",
+              "title": "Vehicle registration data",
+              "text": "New vehicle registrations by month, RTO, six-digit PIN code, brand, model, variant and fuel – see [Auto Data & Analytics](/auto-data-analytics)."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "style": "soft",
+          "heading": "How you receive the data",
+          "intro": "Pick one or combine them. We agree fields, frequency and format with your team before go-live.",
+          "ticks": [
+            "**API** – JSON endpoints for your TMS, ERP or in-house apps",
+            "**Control tower screens** – ready-made milestone views and alerts",
+            "**Power BI dashboards** – lane, partner and cost analysis",
+            "**Scheduled files** – daily or weekly Excel/CSV extracts by email or SFTP",
+            "**Alerts** – email or WhatsApp-style notifications on exceptions"
+          ]
+        },
+        {
+          "type": "cards",
+          "cols": 3,
+          "heading": "What teams use it for",
+          "note": "Data is used only for the shipments, vehicles and purposes agreed with each client, and handled in line with applicable Indian data and privacy rules.",
+          "items": [
+            {
+              "title": "Operations",
+              "text": "Know which containers are stuck, which trucks are late and which cut-offs are at risk – today."
+            },
+            {
+              "title": "Finance",
+              "text": "Reduce detention, demurrage and waiting charges; audit freight bills against real events."
+            },
+            {
+              "title": "Management",
+              "text": "Lead-time, transit-time and partner-performance trends across every mode and lane."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Need a specific data feed?",
+          "text": "Tell us the mode, lanes and fields you need – we will confirm coverage and share a sample.",
+          "interest": "Logistics Data"
+        }
+      ]
+    },
+    {
+      "file": "auto-data-analytics.html",
+      "path": "/auto-data-analytics",
+      "crumb": "Auto Data & Analytics",
+      "title": "Automotive Data, Vehicle Registration Analytics & Power BI Dashboards | SCM Tech Consulting",
+      "description": "Vehicle registration data by RTO, PIN code, brand, model and fuel, export–import trade data, market share analysis, and Power BI, Excel and SQL reporting services for automotive and industrial companies in India.",
+      "image": "/assets/control-room.jpg",
+      "imageAlt": "Logistics control room screen with India map, shipment routes and dashboards",
+      "pageHeading": "Auto data, analytics and Power BI reporting",
+      "pageLead": "Registration, trade and logistics data turned into market share, demand maps and dashboards your sales and planning teams use every week.",
+      "sections": [
+        {
+          "type": "split",
+          "icon": "car",
+          "heading": "Automotive data intelligence",
+          "intro": "For OEMs, dealers, component makers, financiers and consultants who need to know exactly where vehicles are selling.",
+          "cardLink": {
+            "text": "Ask for a sample dataset →",
+            "href": "/contact?interest=Auto%20Data"
+          },
+          "ticks": [
+            "**Vehicle registration data** – monthly, by RTO, six-digit PIN code, brand, model, variant and fuel or powertrain",
+            "**Market share** – brand and model share by state, RTO and PIN, with monthly trends",
+            "**Fuel and EV mix** – petrol, diesel, CNG, hybrid and EV adoption by geography",
+            "**Dealer territory planning** – demand mapping by PIN cluster for new outlets and sales focus",
+            "**Export–import trade data** – country, product and buyer-level trade data for market entry and competitor tracking"
+          ]
+        },
+        {
+          "type": "cards",
+          "cols": 4,
+          "style": "soft",
+          "heading": "Data reporting and Power BI dashboards",
+          "intro": "We build reports on your data as well as ours – from a one-time analysis to dashboards that refresh every morning.",
+          "items": [
+            {
+              "icon": "chart",
+              "title": "Power BI dashboards",
+              "text": "Data models, DAX measures, drill-downs and scheduled refresh for sales, logistics and finance."
+            },
+            {
+              "icon": "file",
+              "title": "Excel automation",
+              "text": "Power Query, pivots and templates that turn hours of copy-paste into one refresh."
+            },
+            {
+              "icon": "db",
+              "title": "SQL & data models",
+              "text": "Clean, joined tables from ERP extracts, portals and spreadsheets – one source for every report."
+            },
+            {
+              "icon": "bell",
+              "title": "MIS & KPI reporting",
+              "text": "Weekly and monthly MIS packs, KPI scorecards and exception reports for management."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Typical dashboards we deliver",
+          "head": [
+            "Dashboard",
+            "Who uses it",
+            "Key measures"
+          ],
+          "rows": [
+            [
+              "Registration market share",
+              "OEM and dealer sales teams",
+              "Share by brand, model, RTO, PIN; month-on-month change"
+            ],
+            [
+              "Fuel and EV adoption",
+              "Product and strategy teams",
+              "Fuel mix by geography, EV growth, segment trends"
+            ],
+            [
+              "Logistics performance",
+              "Logistics and plant heads",
+              "On-time %, transit time, cost per trip, transporter ranking"
+            ],
+            [
+              "EXIM control tower",
+              "EXIM and customer service teams",
+              "Clearance time, cut-off misses, detention exposure"
+            ],
+            [
+              "Trade intelligence",
+              "Export sales and sourcing",
+              "Buyers, volumes and prices by country and product"
+            ]
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Turn your data into a dashboard",
+          "text": "Send us a sample file – we will suggest the dashboard and show a first version.",
+          "interest": "Power BI"
+        }
+      ]
+    },
+    {
+      "file": "industries.html",
+      "path": "/industries",
+      "crumb": "Industries",
+      "title": "Industries – Automotive, Engineering, Chemicals, Textiles, FMCG, Forwarders | SCM Tech Consulting",
+      "description": "Logistics technology and data solutions for automotive, engineering, chemicals and pharma, textiles, agri and food, FMCG, steel, electronics, freight forwarders, CHAs, e-commerce and 3PL companies in India.",
+      "image": "/assets/ship-tracking.jpg",
+      "imageAlt": "Container ship at sea tracked by satellite along a global route",
+      "pageHeading": "Industries we serve",
+      "pageLead": "Each industry moves different cargo with different documents and partners. We configure TMS, control towers and analytics for yours.",
+      "sections": [
+        {
+          "type": "industries"
+        },
+        {
+          "type": "split",
+          "style": "soft",
+          "heading": "Common results across industries",
+          "intro": "Whatever the cargo, clients start with the same goals: fewer surprises, lower penalty costs and faster answers to customers.",
+          "ticks": [
+            "Earlier warning on delayed vessels, rail legs and trucks",
+            "Fewer missed cut-offs and documentation errors",
+            "Lower detention, demurrage and waiting charges",
+            "Transporter and partner performance measured on real events",
+            "One dashboard for operations, finance and management"
+          ]
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "file": "about.html",
+      "path": "/about",
+      "crumb": "About",
+      "title": "About SCM Tech Consulting LLP – Founders Mr. Abhishek & Mr. Praveen, Nashik",
+      "description": "SCM Tech Consulting LLP is a Nashik, Maharashtra based logistics technology and data company founded by Mr. Abhishek and Mr. Praveen, building TMS, EXIM control towers and Power BI analytics.",
+      "image": "/assets/hero.jpg",
+      "imageAlt": "Illustration of a container ship, port cranes, container train and truck connected by tracking pins across a world map",
+      "pageHeading": "About SCM Tech Consulting LLP",
+      "pageLead": "A logistics technology and data company from Nashik, Maharashtra, helping Indian businesses see and control their supply chains.",
+      "sections": [
+        {
+          "type": "split",
+          "heading": "What we do",
+          "paragraphs": [
+            "We combine hands-on logistics operations experience with data engineering. Our products – a transport management system, export and EXIM control towers, multimodal logistics data and automotive analytics – are built around how shipments really move in India: bookings, customs, rail legs, trucks and cut-offs.",
+            "We work with manufacturers, exporters, importers, freight forwarders and CHAs, and with sales and strategy teams that need reliable market data."
+          ],
+          "cardTitle": "How we work",
+          "ticks": [
+            "Start small: a pilot on your own lanes and data",
+            "Show results in dashboards your teams already understand",
+            "Keep your data private and used only for agreed purposes",
+            "Stay involved after go-live with monthly reviews"
+          ]
+        },
+        {
+          "type": "founders",
+          "style": "soft",
+          "heading": "Founders"
+        },
+        {
+          "type": "office",
+          "heading": "Our office",
+          "text": "We serve clients across India – Pune, Mumbai, Nashik, Gujarat and beyond – on-site and online."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "file": "contact.html",
+      "path": "/contact",
+      "crumb": "Contact",
+      "title": "Contact SCM Tech Consulting – Request a TMS, Control Tower or Data Demo",
+      "description": "Request a demo of our transport management system, export or EXIM control tower, logistics data or Power BI dashboards. Write to info@scmtechconsulting.com – SCM Tech Consulting LLP, Nashik.",
+      "image": "/assets/ship-tracking.jpg",
+      "imageAlt": "Container ship at sea tracked by satellite along a global route",
+      "pageHeading": "Request a demo or ask a question",
+      "pageLead": "Fill in the form and your request comes straight to our team by email. We reply within one working day.",
+      "sections": [
+        {
+          "type": "contact",
+          "interests": [
+            "TMS",
+            "Export Control Tower",
+            "EXIM Control Tower",
+            "Logistics Data",
+            "Auto Data",
+            "Power BI",
+            "Partnership",
+            "Other"
+          ],
+          "nextTitle": "What happens next",
+          "next": [
+            "We reply within one working day",
+            "A 30-minute call to understand your lanes and goals",
+            "A demo on sample or your own data",
+            "A clear proposal with scope, timeline and price"
+          ]
+        }
+      ]
+    }
+  ]
+}

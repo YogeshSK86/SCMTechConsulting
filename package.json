@@ -1,0 +1,9 @@
+{
+  "name": "scmtechconsulting-website",
+  "version": "1.1.0",
+  "private": true,
+  "description": "SCM Tech Consulting LLP website – all text in content.json, pages built by build.js on every Vercel deploy",
+  "scripts": { "build": "node build.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "nodemailer": "^6.9.14" }
+}
